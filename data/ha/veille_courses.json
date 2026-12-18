@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "genere_le": "2026-12-11T17:39:23+01:00",
-  "semaine_du": "2026-12-14",
-  "resume": "Semaine pauvre : 8 des 31 articles de la liste ont un prix. Deux prises franches, le jambon au torchon 1 kg à 9,50 € au drive de Montauban (jusqu'au 20) et le lait U 6x1 L à 5,18 € chez Super U Breteil avec un retrait le mardi 15 pour les 10 % en € Carte U. Lundi 14 est la journée la plus rentable, dernier jour des catalogues Aldi et Netto. Deux mécaniques se ferment le 13 : e-coupon café Intermarché (5 € rendus dès 25 €, drive accepté) et vins (10 € par 30 €) ; les bons jouets Intermarché s'utilisent du 14 au 20. Œufs, fromages, légumes et poisson : rien du tout.",
+  "genere_le": "2026-12-18T17:40:00+01:00",
+  "semaine_du": "2026-12-21",
+  "resume": "Semaine pauvre, la deuxième d'affilée : 6 des 31 articles de la liste ont une promo. L'essentiel est chez Aldi et Lidl sur le trajet de Thomas (filets de poulet 8,00 €/kg, jambon Marsigny 8,50 €/kg, tomate 1,69 €/kg) ; le drive de Montauban vaut pour la lessive et le shampooing jusqu'au 24. Rien ne justifie un arrêt côté Rennes, sauf un retrait le MARDI 22 chez Super U Breteil pour les 10 % reversés en € Carte U sur les produits U (dès 15 € d'achat, crédités et non déduits). Trois offres meurent les 19-20/12 : le jambon bloc 1 kg à 9,50 € n'est PAS reconduit.",
   "enseignes": {
     "leclerc": "Leclerc Pleumeleuc",
     "intermarche": "Intermarché Montauban",
@@ -11,24 +11,18 @@
   "comparatif": [
     {
       "produit": "Œufs",
-      "format": "boîte de 12",
+      "format": "6 œufs",
       "unite": "unite",
-      "leclerc": {
-        "prix": 2.77,
-        "pu": 0.2308,
-        "promo": false,
-        "fin": null,
-        "libelle": "De Nos Régions x12, prix courant drive"
-      },
+      "leclerc": null,
       "intermarche": {
-        "prix": 2.86,
-        "pu": 0.2383,
-        "promo": false,
-        "fin": null,
-        "libelle": "Matines x12, prix courant drive"
+        "prix": 1.69,
+        "pu": 0.2817,
+        "promo": true,
+        "fin": "2026-12-24",
+        "libelle": "Breizh 6 gros œufs"
       },
       "superu": null,
-      "moins_cher": "leclerc",
+      "moins_cher": "intermarche",
       "record_pu": 0.171
     },
     {
@@ -39,7 +33,7 @@
       "intermarche": null,
       "superu": null,
       "moins_cher": null,
-      "record_pu": 19.5
+      "record_pu": 21.17
     },
     {
       "produit": "Yaourt à boire",
@@ -73,7 +67,7 @@
     },
     {
       "produit": "Fromage de chèvre",
-      "format": "bûche 400 g",
+      "format": "format non précisé",
       "unite": "kg",
       "leclerc": null,
       "intermarche": null,
@@ -103,7 +97,7 @@
     },
     {
       "produit": "Salade",
-      "format": "pièce",
+      "format": "à la pièce",
       "unite": "piece",
       "leclerc": null,
       "intermarche": null,
@@ -113,17 +107,7 @@
     },
     {
       "produit": "Courgette",
-      "format": "au kilo",
-      "unite": "kg",
-      "leclerc": null,
-      "intermarche": null,
-      "superu": null,
-      "moins_cher": null,
-      "record_pu": 1.19
-    },
-    {
-      "produit": "Tomate",
-      "format": "au kilo",
+      "format": "format non précisé",
       "unite": "kg",
       "leclerc": null,
       "intermarche": null,
@@ -132,17 +116,21 @@
       "record_pu": null
     },
     {
+      "produit": "Tomate",
+      "format": "1 kg",
+      "unite": "kg",
+      "leclerc": null,
+      "intermarche": null,
+      "superu": null,
+      "moins_cher": null,
+      "record_pu": 1.69
+    },
+    {
       "produit": "Avocat",
-      "format": "calibre 184/217 g",
+      "format": "à la pièce",
       "unite": "piece",
       "leclerc": null,
-      "intermarche": {
-        "prix": 1.95,
-        "pu": null,
-        "promo": true,
-        "fin": "2026-12-20",
-        "libelle": "Avocat affiné, au lieu de 2,55 € — calibre, pas conditionnement"
-      },
+      "intermarche": null,
       "superu": null,
       "moins_cher": null,
       "record_pu": 0.65
@@ -159,7 +147,7 @@
     },
     {
       "produit": "Prune",
-      "format": "au kilo",
+      "format": "format non précisé",
       "unite": "kg",
       "leclerc": null,
       "intermarche": null,
@@ -169,18 +157,12 @@
     },
     {
       "produit": "Poire",
-      "format": "sachet 1 kg",
+      "format": "1 kg",
       "unite": "kg",
-      "leclerc": {
-        "prix": 1.99,
-        "pu": 1.99,
-        "promo": true,
-        "fin": "2026-12-19",
-        "libelle": "Fred Poire 1 kg — au-dessus du 1,79 €/kg récurrent de Lidl"
-      },
+      "leclerc": null,
       "intermarche": null,
       "superu": null,
-      "moins_cher": "leclerc",
+      "moins_cher": null,
       "record_pu": 1.79
     },
     {
@@ -195,7 +177,7 @@
     },
     {
       "produit": "Banane",
-      "format": "au kilo",
+      "format": "format non précisé",
       "unite": "kg",
       "leclerc": null,
       "intermarche": null,
@@ -205,7 +187,7 @@
     },
     {
       "produit": "Lardon",
-      "format": "barquette 500 g",
+      "format": "format non précisé",
       "unite": "kg",
       "leclerc": null,
       "intermarche": null,
@@ -214,30 +196,18 @@
       "record_pu": 6.9
     },
     {
-      "produit": "Poulet (filet)",
-      "format": "au kilo",
+      "produit": "Poulet",
+      "format": "format non précisé",
       "unite": "kg",
-      "leclerc": {
-        "prix": 13.0,
-        "pu": 13.0,
-        "promo": false,
-        "fin": null,
-        "libelle": "Volandrie, prix courant drive"
-      },
-      "intermarche": {
-        "prix": 18.15,
-        "pu": 18.15,
-        "promo": false,
-        "fin": null,
-        "libelle": "La Nouvelle Agriculture, prix courant drive"
-      },
+      "leclerc": null,
+      "intermarche": null,
       "superu": null,
-      "moins_cher": "leclerc",
+      "moins_cher": null,
       "record_pu": 7.99
     },
     {
       "produit": "Lait de coco",
-      "format": "500 ml",
+      "format": "format non précisé",
       "unite": "L",
       "leclerc": null,
       "intermarche": null,
@@ -247,17 +217,23 @@
     },
     {
       "produit": "Pesto",
-      "format": "pot 190 g",
+      "format": "290 g (2+1 offert)",
       "unite": "kg",
-      "leclerc": null,
+      "leclerc": {
+        "prix": 2.9,
+        "pu": 6.67,
+        "promo": true,
+        "fin": "2026-12-26",
+        "libelle": "Sacla 290 g, 2+1 offert — pu sur les 3 pots"
+      },
       "intermarche": null,
       "superu": null,
-      "moins_cher": null,
+      "moins_cher": "leclerc",
       "record_pu": 5.42
     },
     {
       "produit": "Sardine",
-      "format": "boîte",
+      "format": "format non précisé",
       "unite": "kg",
       "leclerc": null,
       "intermarche": null,
@@ -267,7 +243,7 @@
     },
     {
       "produit": "Cerneaux de noix",
-      "format": "sachet 500 g",
+      "format": "format non précisé",
       "unite": "kg",
       "leclerc": null,
       "intermarche": null,
@@ -277,7 +253,7 @@
     },
     {
       "produit": "Graines d'amande",
-      "format": "sachet 500 g",
+      "format": "format non précisé",
       "unite": "kg",
       "leclerc": null,
       "intermarche": null,
@@ -287,18 +263,24 @@
     },
     {
       "produit": "Shampooing",
-      "format": "flacon",
+      "format": "300 ml",
       "unite": "L",
       "leclerc": null,
-      "intermarche": null,
+      "intermarche": {
+        "prix": 2.3,
+        "pu": 7.67,
+        "promo": true,
+        "fin": "2026-12-24",
+        "libelle": "Le Petit Marseillais Detox Fraîcheur 300 ml"
+      },
       "superu": null,
-      "moins_cher": null,
+      "moins_cher": "intermarche",
       "record_pu": 3.65
     },
     {
       "produit": "Savon",
       "format": "format non précisé",
-      "unite": "unite",
+      "unite": "L",
       "leclerc": null,
       "intermarche": null,
       "superu": null,
@@ -307,21 +289,21 @@
     },
     {
       "produit": "Comté",
-      "format": "à la coupe",
+      "format": "au kg",
       "unite": "kg",
       "leclerc": {
         "prix": 14.25,
         "pu": 14.25,
         "promo": false,
         "fin": null,
-        "libelle": "Prix courant drive Pleumeleuc"
+        "libelle": "prix courant drive Pleumeleuc"
       },
       "intermarche": {
         "prix": 14.51,
         "pu": 14.51,
         "promo": false,
         "fin": null,
-        "libelle": "Prix courant drive Montauban"
+        "libelle": "prix courant drive Montauban"
       },
       "superu": null,
       "moins_cher": "leclerc",
@@ -329,9 +311,15 @@
     },
     {
       "produit": "Fromage râpé",
-      "format": "sachet 1 kg",
+      "format": "500 g / 1 kg",
       "unite": "kg",
-      "leclerc": null,
+      "leclerc": {
+        "prix": 3.29,
+        "pu": 6.58,
+        "promo": false,
+        "fin": null,
+        "libelle": "Valmartin 500 g, prix courant drive"
+      },
       "intermarche": {
         "prix": 7.89,
         "pu": 7.89,
@@ -340,12 +328,12 @@
         "libelle": "Pâturages 1 kg, prix courant drive"
       },
       "superu": null,
-      "moins_cher": "intermarche",
+      "moins_cher": "leclerc",
       "record_pu": 5.64
     },
     {
       "produit": "Carotte râpée",
-      "format": "sac 1 kg entier",
+      "format": "sac 1 kg",
       "unite": "kg",
       "leclerc": null,
       "intermarche": null,
@@ -355,7 +343,7 @@
     },
     {
       "produit": "Mozzarella",
-      "format": "pain 400 g",
+      "format": "format non précisé",
       "unite": "kg",
       "leclerc": null,
       "intermarche": null,
@@ -365,186 +353,168 @@
     },
     {
       "produit": "Café",
-      "format": "1 kg",
+      "format": "250 g",
       "unite": "kg",
-      "leclerc": null,
+      "leclerc": {
+        "prix": 4.1,
+        "pu": 16.4,
+        "promo": true,
+        "fin": "2026-12-26",
+        "libelle": "Cafés Ménez Bré moulu tradition 250 g"
+      },
       "intermarche": null,
       "superu": null,
-      "moins_cher": null,
+      "moins_cher": "leclerc",
       "record_pu": 12.49
     }
   ],
   "opportunites": [
     {
-      "titre": "Jambon cuit au torchon supérieur sans couenne 1 kg",
-      "magasin": "Intermarché Montauban",
-      "qui": "maison",
-      "prix": 9.5,
-      "pu": 9.5,
+      "titre": "Filets de poulet St-Clément 2 kg",
+      "magasin": "Aldi Ploufragan",
+      "qui": "thomas",
+      "prix": 15.99,
+      "pu": 8.0,
       "unite": "kg",
-      "fin": "2026-12-20",
+      "fin": "2026-12-28",
       "niveau": "bon",
       "alerte": true,
-      "note": "Coup de cœur, au lieu de 14,40 € (-34 %). 4,90 € d'économie sur un article, au drive sans détour. Reconduit du run précédent : dernière semaine."
+      "note": "Coup de cœur : casse le palier de 9,99 €/kg, ~4 € gagnés, zéro détour. Réserve : ni prix habituel ni mention frais/surgelé publiés — regarder l'étiquette."
     },
     {
-      "titre": "Lait U demi-écrémé 6x1 L",
-      "magasin": "Super U Breteil",
-      "qui": "charlotte",
-      "prix": 5.18,
-      "pu": 0.863,
-      "unite": "L",
-      "fin": "2026-12-20",
-      "niveau": "bon",
+      "titre": "Jambon supérieur Le Marsigny 140 g",
+      "magasin": "Aldi Ploufragan",
+      "qui": "thomas",
+      "prix": 1.19,
+      "pu": 8.5,
+      "unite": "kg",
+      "fin": "2026-12-28",
+      "niveau": "record",
       "alerte": true,
-      "note": "Au lieu de 6,48 €. 2e meilleur prix du registre. RETRAIT UN MARDI (15/12) pour les 10 % en € Carte U : coût net 0,777 €/L, sous le seuil de stockage. Les 10 % sont crédités, pas déduits du ticket."
+      "note": "Nouveau record tranches du registre (hab. 1,59 €, ratio 1,34). Mais 0,40 € de gain : à prendre au passage, pas à courir après."
     },
     {
-      "titre": "Emmental râpé Milsani 1 kg",
+      "titre": "Milsani emmental râpé 1 kg",
       "magasin": "Aldi Ploufragan",
       "qui": "thomas",
       "prix": 5.99,
       "pu": 5.99,
       "unite": "kg",
       "fin": "2026-12-21",
-      "niveau": "record",
-      "alerte": true,
-      "note": "Égale le 2e meilleur prix du registre, à partir du mardi 15. Son prix habituel publié est 6,99 € : à 6,99 € ce n'est pas une affaire."
-    },
-    {
-      "titre": "Liquide vaisselle Visior 750 ml",
-      "magasin": "E.Leclerc Pleumeleuc",
-      "qui": "charlotte",
-      "prix": 0.93,
-      "pu": 1.24,
-      "unite": "L",
-      "fin": "2026-12-19",
-      "niveau": "record",
-      "alerte": true,
-      "note": "Nouveau record du registre (ancien 1,58 €/L). Mais Leclerc a déjà fait 0,96 €/L en juin : bon prix, pas leur plancher, en prendre deux ou trois."
-    },
-    {
-      "titre": "Croquettes chat Juliet 7,5 kg",
-      "magasin": "Aldi Ploufragan",
-      "qui": "thomas",
-      "prix": 8.99,
-      "pu": 1.199,
-      "unite": "kg",
-      "fin": "2026-12-14",
-      "niveau": "record",
-      "alerte": true,
-      "note": "Record entrée de gamme, DERNIER JOUR lundi 14 et non reconduit ensuite."
-    },
-    {
-      "titre": "Nutella 1 kg",
-      "magasin": "Aldi Ploufragan",
-      "qui": "thomas",
-      "prix": 5.9,
-      "pu": 5.9,
-      "unite": "kg",
-      "fin": "2026-12-14",
       "niveau": "bon",
-      "alerte": false,
-      "note": "Au lieu de 7,38 €. Meilleur prix pour UN SEUL pot ; le 5,54 €/kg de Lidl impose d'en acheter deux. Dernier jour lundi 14."
+      "alerte": true,
+      "note": "Prix habituel publié 6,99 € : ne jamais prendre le 6,99 € pour une promo. LUNDI 21 dernier jour."
     },
     {
-      "titre": "Carottes sac 1 kg",
-      "magasin": "Netto Langueux",
+      "titre": "Tomate ronde 1 kg",
+      "magasin": "Lidl Langueux / Ploufragan",
       "qui": "thomas",
-      "prix": 0.85,
-      "pu": 0.85,
+      "prix": 1.69,
+      "pu": 1.69,
       "unite": "kg",
-      "fin": "2026-12-14",
+      "fin": "2026-12-27",
       "niveau": "bon",
-      "alerte": false,
-      "note": "Égale le record. Le sac entier bat toujours la carotte râpée. Dernier jour lundi 14."
+      "alerte": true,
+      "note": "Sous le seuil de 2 €/kg et sous le gros (1,90 €/kg au 17/12). La fenêtre tomate s'est rouverte."
     },
     {
-      "titre": "Gouda Milsani 600 g",
-      "magasin": "Aldi Ploufragan",
-      "qui": "thomas",
-      "prix": 3.99,
-      "pu": 6.65,
-      "unite": "kg",
-      "fin": "2026-12-14",
-      "niveau": "bon",
-      "alerte": false,
-      "note": "Substituable au râpé. Dernier jour lundi 14."
-    },
-    {
-      "titre": "Noix sèche « Noix de France »",
-      "magasin": "Lidl Ploufragan",
-      "qui": "thomas",
-      "prix": 3.29,
-      "pu": null,
-      "unite": "unite",
-      "fin": "2026-12-16",
-      "niveau": "a_surveiller",
-      "alerte": false,
-      "note": "Au lieu de 4,99 € (-34 %). POIDS NON PUBLIÉ : la même référence est passée deux fois en 1 kg à 3,95 € cet automne, donc record probable. À vérifier sur le sachet."
-    },
-    {
-      "titre": "Essuie-tout Renova",
-      "magasin": "Intermarché Montauban",
-      "qui": "maison",
-      "prix": 6.99,
-      "pu": null,
-      "unite": "rouleau",
-      "fin": "2026-12-20",
-      "niveau": "a_surveiller",
-      "alerte": false,
-      "note": "Au lieu de 10,60 €. NOMBRE DE ROULEAUX NON PUBLIÉ, deuxième semaine : 0,44 €/rl à 16 rouleaux (record, bat Action), 0,58 €/rl à 12 (sans intérêt). Un coup d'œil au paquet trancherait."
-    },
-    {
-      "titre": "Steaks hachés Férial pur bœuf 800 g",
-      "magasin": "E.Leclerc Pleumeleuc",
-      "qui": "charlotte",
-      "prix": 9.99,
-      "pu": 12.49,
-      "unite": "kg",
-      "fin": "2026-12-19",
-      "niveau": "a_surveiller",
-      "alerte": false,
-      "note": "Sous le seuil de 14 €/kg et dénomination valide, mais aucune source ne dit FRAIS ou SURGELÉ. À regarder en rayon avant de prendre."
-    },
-    {
-      "titre": "Lessive liquide Persavon bébé 1,5 L",
-      "magasin": "Intermarché Montauban",
+      "titre": "Lessive liquide bébé Persavon 1,5 L",
+      "magasin": "Intermarché Montauban (drive)",
       "qui": "maison",
       "prix": 2.33,
       "pu": 1.553,
       "unite": "L",
       "fin": "2026-12-24",
       "niveau": "bon",
-      "alerte": false,
-      "note": "Au lieu de 3,89 €. Bon au litre, mais lessive bébé et nombre de lavages non publié : incomparable au seuil de 0,12 €/lavage."
+      "alerte": true,
+      "note": "Hab. 3,89 €, -40 %, ratio 1,67 sain. Le « 30 lavages » n'est PAS publié sur cette offre : record à la dose non acté."
     },
     {
-      "titre": "Papier toilette Action Pure Soft 24 rouleaux 2 plis",
-      "magasin": "Action Pacé",
-      "qui": "charlotte",
+      "titre": "Shampooing Le Petit Marseillais Detox 300 ml",
+      "magasin": "Intermarché Montauban (drive)",
+      "qui": "maison",
+      "prix": 2.3,
+      "pu": 7.67,
+      "unite": "L",
+      "fin": "2026-12-24",
+      "niveau": "a_surveiller",
+      "alerte": false,
+      "note": "Hab. 3,49 €, ratio 1,52. Couvre l'article « Champoing » de la liste."
+    },
+    {
+      "titre": "Steaks hachés façon bouchère VBF 250 g",
+      "magasin": "Aldi Ploufragan",
+      "qui": "thomas",
+      "prix": 3.75,
+      "pu": 15.0,
+      "unite": "kg",
+      "fin": "2026-12-21",
+      "niveau": "bon",
+      "alerte": false,
+      "note": "Hab. 4,49 €, ratio 1,20. Dénomination valide. Zone « correct » (14-16 €/kg). Lundi 21 dernier jour."
+    },
+    {
+      "titre": "Carotte bio 1 kg",
+      "magasin": "Lidl Langueux / Ploufragan",
+      "qui": "thomas",
+      "prix": 1.49,
+      "pu": 1.49,
+      "unite": "kg",
+      "fin": "2026-12-27",
+      "niveau": "a_surveiller",
+      "alerte": false,
+      "note": "Hab. 1,99 €. Sous le gros bio, mais le sac conventionnel Netto à 0,85 €/kg reste 43 % moins cher."
+    },
+    {
+      "titre": "Lyttos yaourt à la grecque 1,1 kg",
+      "magasin": "Aldi Ploufragan",
+      "qui": "thomas",
+      "prix": 1.99,
+      "pu": 1.809,
+      "unite": "kg",
+      "fin": "2026-12-21",
+      "niveau": "bon",
+      "alerte": false,
+      "note": "Sous le repère yaourt nature (1,93 €/kg), mais c'est du grec. Lundi 21 dernier jour."
+    },
+    {
+      "titre": "Avocat à la pièce",
+      "magasin": "Lidl Langueux / Ploufragan",
+      "qui": "thomas",
+      "prix": 0.69,
+      "pu": 0.69,
+      "unite": "piece",
+      "fin": "2026-12-21",
+      "niveau": "bon",
+      "alerte": false,
+      "note": "Hab. 0,99 €. Haut de la fourchette Lidl. Attention au piège du calibre ailleurs : « 184/217 g » est une pièce, pas un lot."
+    },
+    {
+      "titre": "Papier toilette Pure Soft 24 rl 2 plis 180 f",
+      "magasin": "Action Trégueux / Pacé",
+      "qui": "thomas",
       "prix": 4.84,
       "pu": 0.2017,
       "unite": "rouleau",
       "fin": null,
       "niveau": "bon",
       "alerte": false,
-      "note": "Prix permanent, référence du poste. 180 feuilles par rouleau, soit 0,00112 € la feuille."
+      "note": "Prix PERMANENT, revérifié le 18/12. Bat toutes les promos de la semaine (le Sublimo Aldi fait 0,40 €/rl)."
     },
     {
-      "titre": "Essuie-tout Action Pure Soft 2 rouleaux",
-      "magasin": "Action Pacé",
-      "qui": "charlotte",
+      "titre": "Essuie-tout Pure Soft 2 rouleaux",
+      "magasin": "Action Trégueux / Pacé",
+      "qui": "thomas",
       "prix": 0.99,
       "pu": 0.495,
       "unite": "rouleau",
       "fin": null,
       "niveau": "record",
       "alerte": false,
-      "note": "Record du poste, prix permanent."
+      "note": "Record du registre, PERMANENT. Aucune promo essuie-tout cette semaine."
     },
     {
-      "titre": "Litière U agglomérante au charbon actif 5 L",
+      "titre": "Litière U agglomérante charbon actif 5 L",
       "magasin": "Hyper U Yffiniac",
       "qui": "thomas",
       "prix": 4.59,
@@ -553,7 +523,7 @@
       "fin": null,
       "niveau": "bon",
       "alerte": false,
-      "note": "Prix courant. Dix-neuvième semaine sans aucune promo conforme au critère silice ou charbon actif : poste clos, c'est la référence à acheter sans attendre."
+      "note": "Prix courant. Seule litière conforme au critère silice/charbon. Poste CLOS : 20e semaine sans aucune offre."
     }
   ]
 }
